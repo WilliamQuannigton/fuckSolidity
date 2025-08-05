@@ -260,3 +260,7 @@ forge test -vvv
 
 ### 测试报告文档
 详细的测试报告请查看: [TEST_REPORT.md](./TEST_REPORT.md) 
+
+### sepolia 测试网合约部署地址
+NftAuction: https://sepolia.etherscan.io/address/0x951098553349F84B64F0BF768766895413F5a905
+NftAuctionFactory: https://sepolia.etherscan.io/address/0xB476b0C6E2354B9928505FeCb086edbf8dB4dfc6
