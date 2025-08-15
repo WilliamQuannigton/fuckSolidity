@@ -6,8 +6,7 @@ libs = ["lib"]
 remappings = [
     '@openzeppelin/contracts=lib/openzeppelin-contracts/contracts',
     '@chainlink/contracts=lib/chainlink-brownie-contracts/contracts/',
-    '@chainlink/contracts-ccip=lib/ccip-contracts/contracts-ccip/',
-    'lib/ccip-contracts/contracts-ccip/src/v0.8/vendor/openzeppelin-solidity/v4.8.3/contracts/=lib/openzeppelin-contracts/contracts/'
+    '@chainlink/contracts-ccip=lib/ccip-contracts/contracts-ccip/'
 ]
 solc_version = "0.8.22"
 optimizer = true
